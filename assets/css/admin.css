@@ -1,0 +1,14 @@
+.wani-wrap .wani-card{background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:4px 20px 16px;margin:16px 0;max-width:820px}
+.wani-wrap .wani-card h2{margin:14px 0 8px}
+.wani-wrap .wani-badge{display:inline-block;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:600;color:#fff}
+.wani-wrap .wani-good{background:#00a32a}
+.wani-wrap .wani-bad{background:#d63638}
+.wani-wrap .wani-steps{margin:8px 0 14px;padding-inline-start:20px}
+.wani-wrap .wani-steps li{margin-bottom:6px}
+.wani-wrap .wani-checks{display:flex;flex-wrap:wrap;gap:6px 18px;margin:6px 0 14px}
+.wani-wrap .wani-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.wani-wrap .wani-inline-form{display:inline-block;margin:0}
+.wani-wrap .wani-table td:first-child{width:38%;font-weight:600}
+.wani-wrap .wani-dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-inline-start:6px;vertical-align:middle}
+.wani-wrap .wani-ok{background:#00a32a}
+.wani-wrap .wani-warn{background:#dba617}
